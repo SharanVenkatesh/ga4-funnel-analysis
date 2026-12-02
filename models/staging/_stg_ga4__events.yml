@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: stg_ga4__events
+    description: "One row per GA4 event from Nov 26, 2020, with session ID and segment columns."
+    columns:
+      - name: event_name
+        data_tests:
+          - not_null
+      - name: user_pseudo_id
+        data_tests:
+          - not_null
+      - name: event_date
+        data_tests:
+          - not_null
