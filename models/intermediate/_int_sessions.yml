@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: int_sessions
+    description: "One row per session (user + session ID) with funnel step flags."
+    columns:
+      - name: session_key
+        description: "Unique session ID: user_pseudo_id + ga_session_id."
+        data_tests:
+          - unique
+          - not_null
+      - name: user_pseudo_id
+        data_tests:
+          - not_null
+      - name: ga_session_id
+        data_tests:
+          - not_null
